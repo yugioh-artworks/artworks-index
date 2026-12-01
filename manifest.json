@@ -355930,6 +355930,15 @@
    }
   },
   "21879": {
+   "1": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/2/18/79_1.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/2/18/79_1.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/2/18/79_1.png", "source": "neuron_rush" }
+     ]
+    }
+   },
    "101": {
     "bestArt": "//artworks-jp-rn.ygoresources.com/2/18/79_101.png",
     "bestOCG": "//artworks-jp-rn.ygoresources.com/2/18/79_101.png",
@@ -593596,7 +593605,7 @@
   }
  },
  "neuron_version": {
-  "jRush_high": "1.1.302",
+  "jRush_high": "1.1.303",
   "ocg_high": "1.1.628",
   "tcg_high": "1.1.631"
  }
