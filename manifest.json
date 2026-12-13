@@ -428511,6 +428511,9 @@
     "bestArt": "//artworks-jp-n.ygoresources.com/0/49/89_3.png",
     "bestOCG": "//artworks-jp-n.ygoresources.com/0/49/89_3.png",
     "idx": {
+     "ae": [
+      { "path": "//artworks-ae-db.ygoresources.com/0/49/89_3.png", "source": "database" }
+     ],
      "ja": [
       { "path": "//artworks-jp-n.ygoresources.com/0/49/89_3.png", "source": "neuron_high" },
       { "path": "//artworks-jp-db.ygoresources.com/0/49/89_3.png", "source": "database" }
