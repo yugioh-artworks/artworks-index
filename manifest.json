@@ -354510,10 +354510,11 @@
     }
    },
    "2": {
-    "bestArt": "//artworks-jp-db.ygoresources.com/2/18/17_2.png",
-    "bestOCG": "//artworks-jp-db.ygoresources.com/2/18/17_2.png",
+    "bestArt": "//artworks-jp-n.ygoresources.com/2/18/17_2.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/18/17_2.png",
     "idx": {
      "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/18/17_2.png", "source": "neuron_high" },
       { "path": "//artworks-jp-db.ygoresources.com/2/18/17_2.png", "source": "database" }
      ]
     }
@@ -382955,7 +382956,7 @@
   "23305": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/5_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/5_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/5_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/5_1.png",
     "idx": {
      "ae": [
@@ -382977,6 +382978,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/5_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/5_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/5_1.png", "source": "database" }
      ]
@@ -382986,7 +382990,7 @@
   "23306": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/6_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/6_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/6_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/6_1.png",
     "idx": {
      "ae": [
@@ -383008,6 +383012,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/6_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/6_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/6_1.png", "source": "database" }
      ]
@@ -383017,7 +383024,7 @@
   "23307": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/7_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/7_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/7_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/7_1.png",
     "idx": {
      "ae": [
@@ -383039,6 +383046,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/7_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/7_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/7_1.png", "source": "database" }
      ]
@@ -383048,7 +383058,7 @@
   "23308": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/8_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/8_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/8_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/8_1.png",
     "idx": {
      "ae": [
@@ -383070,6 +383080,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/8_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/8_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/8_1.png", "source": "database" }
      ]
@@ -383079,7 +383092,7 @@
   "23309": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/9_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/9_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/9_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/9_1.png",
     "idx": {
      "ae": [
@@ -383101,6 +383114,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/9_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/9_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/9_1.png", "source": "database" }
      ]
@@ -383110,7 +383126,7 @@
   "23310": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/10_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/10_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/10_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/10_1.png",
     "idx": {
      "ae": [
@@ -383132,6 +383148,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/10_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/10_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/10_1.png", "source": "database" }
      ]
@@ -383141,7 +383160,7 @@
   "23311": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/33/11_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/33/11_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/33/11_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/33/11_1.png",
     "idx": {
      "ae": [
@@ -383162,6 +383181,9 @@
      ],
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/33/11_1.png", "source": "database" }
+     ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/33/11_1.png", "source": "neuron_high" }
      ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/33/11_1.png", "source": "database" }
@@ -387740,7 +387762,7 @@
   "23522": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/22_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/22_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/22_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/22_1.png",
     "idx": {
      "ae": [
@@ -387762,6 +387784,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/22_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/22_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/22_1.png", "source": "database" }
      ]
@@ -387771,7 +387796,7 @@
   "23523": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/23_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/23_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/23_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/23_1.png",
     "idx": {
      "ae": [
@@ -387793,6 +387818,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/23_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/23_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/23_1.png", "source": "database" }
      ]
@@ -387802,7 +387830,7 @@
   "23524": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/24_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/24_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/24_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/24_1.png",
     "idx": {
      "ae": [
@@ -387824,6 +387852,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/24_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/24_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/24_1.png", "source": "database" }
      ]
@@ -387833,7 +387864,7 @@
   "23525": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/25_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/25_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/25_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/25_1.png",
     "idx": {
      "ae": [
@@ -387855,6 +387886,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/25_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/25_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/25_1.png", "source": "database" }
      ]
@@ -387864,7 +387898,7 @@
   "23526": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/26_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/26_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/26_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/26_1.png",
     "idx": {
      "ae": [
@@ -387886,6 +387920,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/26_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/26_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/26_1.png", "source": "database" }
      ]
@@ -387895,7 +387932,7 @@
   "23527": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/27_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/27_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/27_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/27_1.png",
     "idx": {
      "ae": [
@@ -387917,6 +387954,9 @@
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/27_1.png", "source": "database" }
      ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/27_1.png", "source": "neuron_high" }
+     ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/27_1.png", "source": "database" }
      ]
@@ -387926,7 +387966,7 @@
   "23528": {
    "1": {
     "bestArt": "//artworks-en-n.ygoresources.com/2/35/28_1.png",
-    "bestOCG": "//artworks-ae-db.ygoresources.com/2/35/28_1.png",
+    "bestOCG": "//artworks-jp-n.ygoresources.com/2/35/28_1.png",
     "bestTCG": "//artworks-en-n.ygoresources.com/2/35/28_1.png",
     "idx": {
      "ae": [
@@ -387947,6 +387987,9 @@
      ],
      "it": [
       { "path": "//artworks-it-db.ygoresources.com/2/35/28_1.png", "source": "database" }
+     ],
+     "ja": [
+      { "path": "//artworks-jp-n.ygoresources.com/2/35/28_1.png", "source": "neuron_high" }
      ],
      "pt": [
       { "path": "//artworks-pt-db.ygoresources.com/2/35/28_1.png", "source": "database" }
@@ -594679,7 +594722,7 @@
  },
  "neuron_version": {
   "jRush_high": "1.1.306",
-  "ocg_high": "1.1.637",
+  "ocg_high": "1.1.638",
   "tcg_high": "1.1.631"
  }
 }
