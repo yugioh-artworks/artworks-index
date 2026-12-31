@@ -262611,6 +262611,15 @@
       { "path": "//artworks-jp-rn.ygoresources.com/1/77/20_1.png", "source": "neuron_rush" }
      ]
     }
+   },
+   "2": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/1/77/20_2.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/1/77/20_2.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/1/77/20_2.png", "source": "neuron_rush" }
+     ]
+    }
    }
   },
   "17721": {
@@ -342469,6 +342478,15 @@
       { "path": "//artworks-jp-rn.ygoresources.com/2/12/70_101.png", "source": "neuron_rush" }
      ]
     }
+   },
+   "2": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/2/12/70_2.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/2/12/70_2.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/2/12/70_2.png", "source": "neuron_rush" }
+     ]
+    }
    }
   },
   "21271": {
@@ -349642,6 +349660,15 @@
     "idx": {
      "ja": [
       { "path": "//artworks-jp-rn.ygoresources.com/2/15/91_1.png", "source": "neuron_rush" }
+     ]
+    }
+   },
+   "2": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/2/15/91_2.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/2/15/91_2.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/2/15/91_2.png", "source": "neuron_rush" }
      ]
     }
    }
@@ -393619,6 +393646,15 @@
       { "path": "//artworks-jp-rn.ygoresources.com/2/41/1_1.png", "source": "neuron_rush" }
      ]
     }
+   },
+   "2": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/2/41/1_2.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/2/41/1_2.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/2/41/1_2.png", "source": "neuron_rush" }
+     ]
+    }
    }
   },
   "24102": {
@@ -393628,6 +393664,15 @@
     "idx": {
      "ja": [
       { "path": "//artworks-jp-rn.ygoresources.com/2/41/2_1.png", "source": "neuron_rush" }
+     ]
+    }
+   },
+   "2": {
+    "bestArt": "//artworks-jp-rn.ygoresources.com/2/41/2_2.png",
+    "bestOCG": "//artworks-jp-rn.ygoresources.com/2/41/2_2.png",
+    "idx": {
+     "ja": [
+      { "path": "//artworks-jp-rn.ygoresources.com/2/41/2_2.png", "source": "neuron_rush" }
      ]
     }
    }
@@ -595100,7 +595145,7 @@
   }
  },
  "neuron_version": {
-  "jRush_high": "1.1.306",
+  "jRush_high": "1.1.308",
   "ocg_high": "1.1.641",
   "tcg_high": "1.1.631"
  }
